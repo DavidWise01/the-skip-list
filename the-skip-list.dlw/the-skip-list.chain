@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1992
+slug  : the-skip-list
+seal  : add7952f29c0ec18d4beb7438433f711336513d97592b38e4af499cd998a6cc2
+prev  : 1da550a7451f938e2cb9486b6a4fa2a6ac7ea7900c3cc82c75b31b6480115c6c
+link  : 7252de97041a5fbd8fa92b0e54354d07ec04649e31840387815864af7776fc19
+head  : 7252de97041a5fbd8fa92b0e54354d07ec04649e31840387815864af7776fc19
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
